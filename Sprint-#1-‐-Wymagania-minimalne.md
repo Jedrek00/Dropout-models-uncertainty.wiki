@@ -17,9 +17,9 @@ Dropout [3] oraz Cutout Dropout [4]
 
 ***
 
-1. Przygotowanie zbioru danych według wcześniejszej specyfikacji
+1. Przygotowanie zbioru danych według wcześniejszej specyfikacji. Osobny folder do zdjęć - każdy ma mieć lokalnie, na gita nie wrzucamy - folder do gitignore. W kodzie zapisać "jeśli w folderze data/ nie ma fotek to pobierz. https://pytorch.org/vision/stable/generated/torchvision.datasets.CIFAR10.html
 2. Implementacja pipeline'u uczenia. Przygotowanie danych -> uczenie (mlflow) -> zapisywanie (wizualizacja z pkt 4.)
-3. Implementacja Modeli i odpowiadających im Dropoutów - zacząć od dense, potem cnn; każdy model w osobnym pliku (TODO, możliwe że każdy dropout też w osobnym pliku)
+3. Implementacja modeli i odpowiadających im Dropoutów - zacząć od dense, potem cnn; każdy model w osobnym pliku (TODO, możliwe że każdy dropout też w osobnym pliku)
  - Dense:
    - Standard Dropout - zaimplementowane w PyTorch
    - DropConnect - trzeba przejrzeć stacka, czy ktoś tego nie napisał (https://stackoverflow.com/questions/59970510/dropconnect-implementation-in-pytorch?fbclid=IwAR1Xutkx2j9PM4ciW6s84Upi1wq59mzRscj54VHukOu73cL1tw4-mzZ7wSY)
